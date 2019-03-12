@@ -6,7 +6,7 @@ It is running k-fold cross-validation. It accepts parameters:
 * shuffle - decides if shuffle samples before training, The default set to True.
 * random_seed - a seed
 
-To use this validation please set `validation_type=kfold`. 
+To use this validation please set `validation_type=kfold`. In this validation scenario, there will be created `k_folds` of machine learning models (if you set `k_folds=5` then as a result 5 models will be trained on different portions of data). 
 
 #### Example paramaters for k-fold validation
 
@@ -23,7 +23,9 @@ To use this validation please set `validation_type=kfold`.
 ## Split Validation
 It accepts parameters: 
 * train_ratio - what ratio of samples should be used for training. Should be in 0 - 1 range.
-* stratify (available only for classification tasks)
-* shuffle
+* stratify - decides if samples will be distributed equally in classes between training and validation subsets.  It is available only for classification tasks. The default is set to False.
+* shuffle - decides if shuffle samples before training, The default set to True.
+* random_seed - a seed
+
 
 ## Validation with Dataset
