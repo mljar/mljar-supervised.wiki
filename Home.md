@@ -7,11 +7,11 @@ It is working on tabular datasets. It supports the following machine learning ta
 - multiclass classification
 - regression
 
-Content:
+### Content
  - [[Model validation approaches|Validation]]
 
 
-For the near future there is on the roadmap:
+### For the near future there is on the roadmap:
 - anomaly detection 
 - time series forecasting
 - NLP tasks
