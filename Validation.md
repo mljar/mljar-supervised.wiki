@@ -6,7 +6,7 @@ It is running k-fold cross-validation. It accepts parameters:
 * shuffle - decides if shuffle samples before training, The default set to True.
 * random_seed - a seed
 
-To use this validation please set `validation_type=kfold`. In this validation scenario, there will be created `k_folds` of machine learning models (if you set `k_folds=5` then as a result 5 models will be trained on different portions of data). 
+To use this validation please set `validation_type="kfold"`. In this validation scenario, there will be created `k_folds` of machine learning models (if you set `k_folds=5` then as a result 5 models will be trained on different portions of data). 
 
 #### Example paramaters for k-fold validation
 
@@ -28,4 +28,28 @@ It accepts parameters:
 * random_seed - a seed
 
 
-## Validation with Dataset
+To use this validation please set `validation_type="split"`. In this validation scenario, there will be created one machine learning model. 
+
+#### Example paramaters for train/validation split
+
+```
+{
+  "validation_type": "split",
+  "train_ratio": 0.8,
+  "shuffle": True,
+  "stratify": False,
+  "random_seed": 123
+}
+```
+
+## Validation with a separate dataset (validation dataset)
+
+To use this validation please set `validation_type="with_dataset"`. In this validation scenario, there will be created one machine learning model. Please make sure that you provide *train* and *validation* datasets. There should be different datasets, not the same!
+
+#### Example parameters for validation with separate dataset
+
+```
+{
+  "validation_type": "with_dataset",
+}
+```
