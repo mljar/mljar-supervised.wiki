@@ -6,6 +6,20 @@ It is running k-fold cross-validation. It accepts parameters:
 * shuffle - decides if shuffle samples before training, The default set to True.
 * random_seed - a seed
 
+To use this validation please set `validation_type=kfold`. 
+
+#### Example paramaters for k-fold validation
+
+```
+{
+  "validation_type": "kfold",
+  "k_folds": 5,
+  "shuffle": True,
+  "stratify": False,
+  "random_seed": 123
+}
+```
+
 ### Split Validation
 It accepts parameters: 
 * train_ratio - what ratio of samples should be used for training. Should be in 0 - 1 range.
