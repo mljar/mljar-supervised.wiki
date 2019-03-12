@@ -15,3 +15,5 @@ For the near future there is on the roadmap:
 - anomaly detection 
 - time series forecasting
 - NLP tasks
+- recommendation algorithms
+- clustering algorithms
